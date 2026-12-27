@@ -31,3 +31,6 @@ jobs:
           file: ./Dockerfile.docs
           push: true
           tags: registry.cn-hangzhou.aliyuncs.com/alain/docs:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=min
+          provenance: false
